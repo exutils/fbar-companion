@@ -1,0 +1,9 @@
+id: threshold-aggregate
+category: Thresholds
+enabled_by_default: true
+applies_to: [review, compare, prepare]
+text: >-
+  The $10,000 threshold applies to the combined maximum of all foreign accounts at any time in the year, not to
+  year-end balances.
+short: >-
+  The $10,000 threshold is the combined maximum at any time in the year.

@@ -1,0 +1,8 @@
+id: foreign-insurance
+category: Account types
+enabled_by_default: false
+applies_to: [review, compare, prepare]
+text: >-
+  Ask about cash-value life insurance or annuity policies issued by foreign insurers.
+short: >-
+  Ask about foreign cash-value insurance or annuity policies.

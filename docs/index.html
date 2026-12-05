@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FBAR Companion · Chat with FBAR, privately</title>
+  <meta name="description" content="A free desktop app for US expats. Review, summarize and prepare your FBAR with the AI you already use, without sharing names or account numbers.">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="landing.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="landing.js" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="app-icon" viewBox="0 0 120 120">
+      <rect width="120" height="120" rx="28" fill="#F2F3F9"/>
+      <path d="M33 20h34l14 14v48a6 6 0 0 1-6 6H33a6 6 0 0 1-6-6V26a6 6 0 0 1 6-6z" fill="#FFFFFF" stroke="#C7CCE8" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M67 20v10a4 4 0 0 0 4 4h10" fill="none" stroke="#C7CCE8" stroke-width="2.5" stroke-linejoin="round"/>
+      <rect x="36" y="42" width="30" height="6" rx="3" fill="#4A5FC1"/>
+      <rect x="36" y="54" width="22" height="6" rx="3" fill="#B5BDE8"/>
+      <rect x="36" y="66" width="16" height="6" rx="3" fill="#B5BDE8"/>
+      <path d="M66 64h28a10 10 0 0 1 10 10v10a10 10 0 0 1-10 10h-14l-9 8v-8h-5a10 10 0 0 1-10-10V74a10 10 0 0 1 10-10z" fill="#4A5FC1"/>
+      <circle cx="71" cy="79" r="3.2" fill="#FFFFFF"/>
+      <circle cx="80" cy="79" r="3.2" fill="#FFFFFF" fill-opacity=".8"/>
+      <circle cx="89" cy="79" r="3.2" fill="#FFFFFF" fill-opacity=".6"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="#top"><svg width="28" height="28" aria-hidden="true"><use href="#app-icon"/></svg>FBAR Companion</a>
+      <div class="nav-links">
+        <a href="#how">How it works</a>
+        <a href="#faq">Questions</a>
+        <a href="#why">Why not upload?</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="top" class="hero">
+      <div class="dots" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <svg class="hero-icon" width="72" height="72" aria-hidden="true"><use href="#app-icon"/></svg>
+        <p class="pill">Free. Local.</p>
+        <h1>Chat with FBAR, privately.</h1>
+        <p class="lede">Review, summarize and prepare your FBAR with your AI.</p>
+        <p class="sub">Free and provided as is. Not legal or tax advice. You’re responsible for what you report, and you file your FBAR with FinCEN yourself.</p>
+        <div class="ctas">
+          <a class="cta primary" href="https://apps.microsoft.com/detail/9NZZWVM7332T">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5l7-1v6H4zM13 5.2l7-1v7.3h-7zM4 13.5h7v6l-7-1zM13 13.5h7v7.3l-7-1z"/></svg>
+            <span class="stack"><small>Get it from</small><strong>Microsoft Store</strong></span>
+          </a>
+          <span class="cta soon" aria-disabled="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.5 3.5c-1 .1-2.2.8-2.8 1.7-.6.8-1 1.9-.8 2.9 1.1 0 2.2-.7 2.8-1.6.6-.9.9-2 .8-3zM18.5 16.3c-.5 1.1-.8 1.6-1.4 2.6-.9 1.4-2.1 3-3.6 3-1.3 0-1.7-.8-3.4-.8-1.8 0-2.2.8-3.5.8-1.5 0-2.6-1.5-3.5-2.9C1.5 15.3 1.2 10.8 2.8 8.4c1.1-1.7 2.9-2.7 4.5-2.7 1.7 0 2.7.9 4.1.9 1.3 0 2.1-.9 4-.9 1.4 0 2.9.8 4 2.1-3.5 1.9-2.9 6.9-.9 8.5z"/></svg>
+            <span class="stack"><small>macOS</small><strong>Coming soon</strong></span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="wrap" style="padding-top: 8px; padding-bottom: 80px">
+      <div class="compare-card">
+        <div class="compare-cols">
+          <div class="compare-col real">
+            <p class="col-label"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="11" width="13" height="9.5" rx="2"/><path d="M8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></svg><b>On your screen</b> · Real values, stays on your computer</p>
+            <div class="pair hl" data-pair="a"><span><span class="name">Banco Alameda</span><br><span class="meta">Madrid ••••4417 · Bank</span></span><span class="value">103,225 USD</span></div>
+            <div class="pair" data-pair="b"><span><span class="name">Brío Inversiones</span><br><span class="meta">Madrid ••••2290 · Securities</span></span><span class="value">34,020 USD</span></div>
+            <div class="pair" data-pair="c"><span><span class="name">Doe, Jane</span><br><span class="meta">Filer · US citizen living in Spain</span></span><span class="meta">TIN •••-••-4421</span></div>
+          </div>
+          <div class="compare-arrow" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+          <div class="compare-col ai">
+            <p class="col-label"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.4-3 7.9-7 9.8-4-1.9-7-5.4-7-9.8V6z"/></svg><b>What your AI sees</b> · Tokens and ranges only</p>
+            <div class="pair hl" data-pair="a"><span class="tok">ACCT-7F3A</span><span class="desc">(ES) bank · 100k–250k</span></div>
+            <div class="pair" data-pair="b"><span class="tok">ACCT-B204</span><span class="desc">(ES) securities · 10k–50k</span></div>
+            <div class="pair" data-pair="c"><span class="tok">PERSON-2C19</span><span class="desc">individual · resident of ES</span></div>
+          </div>
+        </div>
+        <p class="compare-foot">Hover a row to see its token. The real names are swapped back in only on your screen.</p>
+      </div>
+    </section>
+
+    <section id="how" class="tint">
+      <div class="wrap" style="padding-top: 72px; padding-bottom: 72px">
+        <h2 class="section-title">Review, at your own pace.</h2>
+        <p class="section-lede">Pick a mode to build a tailored prompt. Your AI asks the questions, one at a time, and you can ask it anything back.</p>
+        <div class="modes">
+          <div class="mode">
+            <div class="mode-top"><span class="mode-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.5 15.5L20 20"/></svg></span></div>
+            <h3>Review</h3>
+            <p>Goes through this year’s report and asks about what people tend to miss: closed accounts, pensions, accounts you can only sign on.</p>
+          </div>
+          <div class="mode">
+            <div class="mode-top"><span class="mode-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16M7 4L4 7M7 4l3 3M17 20V4M17 20l-3-3M17 20l3-3"/></svg></span></div>
+            <h3>Compare</h3>
+            <p>Lines this year up against last year. New, closed and changed accounts are marked, so the AI starts with what moved.</p>
+          </div>
+          <div class="mode">
+            <div class="mode-top"><span class="mode-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h10M9 12h10M9 19h10M4.5 5.5l1 1 2-2M4.5 12.5l1 1 2-2M4.5 19.5l1 1 2-2"/></svg></span></div>
+            <h3>Prepare</h3>
+            <p>Starts next year’s filing from this one, asks what changed, and turns the answers into a checklist for FinCEN’s own form.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap chat-section" style="padding-top: 80px; padding-bottom: 40px">
+      <div class="panel">
+        <p class="panel-bar"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.4-3 7.9-7 9.8-4-1.9-7-5.4-7-9.8V6z"/></svg><b>The prompt</b> · Tokens only. Nothing is sent by the app.</p>
+<pre class="prompt-text">You are helping a US person review their FBAR (FinCEN Form 114).
+All identifiers are tokens; do not ask for real names or numbers.
+
+<b>## Filer</b>
+<span class="tok">PERSON-2C19</span>, files as individual, resident of ES.
+
+<b>## Accounts: 2024 vs 2025</b>
+- <span class="tok">ACCT-7F3A</span> <span class="tok">INST-91C2</span> (ES) bank        2024: 10k–50k   2025: 100k–250k  <b class="flag">CHANGED</b>
+- <span class="tok">ACCT-B204</span> <span class="tok">INST-3E7D</span> (ES) securities  2024: none      2025: 10k–50k    <b class="flag">NEW</b>
+- <span class="tok">ACCT-D9E1</span> <span class="tok">INST-4A08</span> (ES) bank        2024: 10k–50k   2025: 10k–50k
+    joint owner added: <span class="tok">PERSON-8B3E</span>
+
+<b>## Your task</b>
+Ask me the questions needed to confirm this filing is complete, one at a time.</pre>
+      </div>
+
+      <div class="handoff">
+        <span class="line" aria-hidden="true"></span>
+        <p>Paste it into the AI you already use</p>
+      </div>
+
+      <div class="panel">
+        <p class="panel-bar"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg><b>Your AI chat</b> · Claude, ChatGPT or any assistant you like.</p>
+        <div class="chat">
+          <div class="you cw" style="animation-delay: .1s">
+            <span class="attachment">Prompt from FBAR Companion · 14 lines</span>
+            <p>You are helping a US person review their FBAR (FinCEN Form 114). All identifiers are tokens…</p>
+          </div>
+          <div class="ai">
+            <p class="thought cw" style="animation-delay: .7s">Thought for 4 seconds ›</p>
+            <p class="cw" style="animation-delay: 1.1s">Your foreign accounts are well over the $10,000 threshold, so a 2025 FBAR is required. A few things stand out:</p>
+            <ul>
+              <li class="cw" style="animation-delay: 1.6s"><span class="tok">ACCT-7F3A</span> at <span class="tok">INST-91C2</span> more than doubled, into the 100k–250k range.</li>
+              <li class="cw" style="animation-delay: 2s"><span class="tok">ACCT-B204</span> is new in 2025. It belongs in the report even if it was opened late in the year.</li>
+              <li class="cw" style="animation-delay: 2.4s"><span class="tok">PERSON-8B3E</span> became a joint owner of <span class="tok">ACCT-D9E1</span>, so its full value counts.</li>
+            </ul>
+            <p class="cw" style="animation-delay: 2.9s"><b>First question:</b> did you close any foreign account during 2025, even one with a small balance?</p>
+          </div>
+          <div class="composer cw" style="animation-delay: 3.3s" aria-hidden="true">
+            <span class="placeholder">Reply…</span>
+            <span class="typing"><i></i><i></i><i></i></span>
+            <span class="send"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="wrap" style="padding-top: 56px; padding-bottom: 56px">
+      <h2 class="section-title">Why not just upload my FBAR to an AI?</h2>
+      <p class="section-lede">AI doesn’t need to see your private information to help you. To learn more, ask your AI :)</p>
+      <div class="reasons">
+        <div class="reason">
+          <span class="icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 15.5h5"/></svg></span>
+          <div><h3>It’s all in one file</h3><p>Your name, TIN, every account number, every bank and each account’s maximum value.</p></div>
+        </div>
+        <div class="reason">
+          <span class="icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/><path d="M12 8v3M12 13h.01"/></svg></span>
+          <div><h3>Uploads tend to stick around</h3><p>A file you share can stay in your chat history and under the provider’s terms, long after you’ve filed.</p></div>
+        </div>
+        <div class="reason">
+          <span class="icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.4-3 7.9-7 9.8-4-1.9-7-5.4-7-9.8V6z"/><path d="M9 11.5h6M9 14.5h4"/></svg></span>
+          <div><h3>The AI needs less than you think</h3><p>To check a filing it needs account types, countries and value ranges, not names or numbers.</p></div>
+        </div>
+        <div class="reason">
+          <span class="icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></svg></span>
+          <div><h3>You see what you share</h3><p>The prompt is plain text with tokens. Read it before you paste, and keep the real values on your side.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap" style="padding-top: 72px; padding-bottom: 72px">
+        <h2 class="section-title">See it in under 90 seconds</h2>
+        <p class="section-lede">From your PDF to a filing checklist, start to finish.</p>
+        <div class="video-frame">
+          <video controls preload="metadata" playsinline poster="media/promo-poster.jpg" aria-label="FBAR Companion tour, 85 seconds">
+            <source src="media/promo.mp4" type="video/mp4">
+            Your browser can’t play this video. <a href="media/promo.mp4">Download it</a> instead.
+          </video>
+          <button type="button" class="video-cover" aria-label="Play the tour video, 85 seconds">
+            <svg width="84" height="84" aria-hidden="true"><use href="#app-icon"/></svg>
+            <span class="title">Use AI to help with your next FBAR, safely.</span>
+            <span class="play"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+            <span class="length">1 min 25 s</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq" style="max-width: 760px; margin: 0 auto; padding: 72px 24px 64px">
+      <h2>Questions</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Can the AI work out which bank or person a token stands for?</summary>
+          <p>No. A token like ACCT-7F3A is a short label, not a scrambled copy of your details, so there is nothing in it to decode, now or in the future. It’s made with a secret key that is created on your computer and never leaves it, which is how the same account keeps the same token every year, so years can still be compared. The prompt keeps only what a review needs, such as country, account type and a value range.</p>
+        </details>
+        <details>
+          <summary>Does FBAR Companion file my FBAR?</summary>
+          <p>No. It isn’t tax software and isn’t connected to FinCEN, the IRS or any agency. It helps you review and prepare, then gives you a checklist. You file on FinCEN’s BSA E-Filing website yourself.</p>
+        </details>
+        <details>
+          <summary>Which AI do I need?</summary>
+          <p>Any chat assistant you already use, such as Claude or ChatGPT. You copy the prompt in and paste its reply back.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-about">
+        <span class="brand-line"><svg width="22" height="22" aria-hidden="true"><use href="#app-icon"/></svg>FBAR Companion</span>
+        <p>Free and provided as is. Not legal or tax advice. You’re responsible for what you report, and you file your FBAR with FinCEN yourself.</p>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,27 @@
+name: Suggest a knowledge-base rule
+description: Something the AI should ask about or check when reviewing an FBAR.
+title: "Rule: "
+labels: [knowledge-base]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping other expats. Please don't include real names, account numbers or other personal data.
+  - type: textarea
+    id: rule
+    attributes:
+      label: The rule
+      description: What should the model ask about or check? One or two sentences.
+      placeholder: Ask whether the filer has signature authority over a child's account. Custodial accounts count.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: When does this come up? Who tends to miss it?
+  - type: input
+    id: source
+    attributes:
+      label: Source (optional)
+      description: A link to FinCEN guidance, the Form 114 instructions or another reliable source.

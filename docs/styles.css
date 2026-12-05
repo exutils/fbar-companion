@@ -1,0 +1,129 @@
+/* Self-contained on purpose: no web fonts, CDNs or analytics, so the site loads nothing from third parties. */
+:root {
+  --bg: #ffffff;
+  --bg-2: #f4f4f5;
+  --border: #e6e6ea;
+  --text: #18181b;
+  --text-2: #52525b;
+  --text-3: #8a8a93;
+  --accent: #4a5fc1;
+  --accent-weak: #eef0fb;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--accent); }
+img { max-width: 100%; height: auto; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 680px; }
+
+header.site { border-bottom: 1px solid var(--border); }
+header.site .wrap { display: flex; align-items: center; gap: 12px; height: 60px; }
+header.site a.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 600; }
+header.site nav { margin-left: auto; display: flex; gap: 18px; font-size: 14px; }
+header.site nav a { color: var(--text-2); text-decoration: none; }
+header.site nav a:hover { color: var(--text); }
+
+.hero { padding: 72px 0 36px; text-align: center; }
+.hero h1 { font-size: clamp(32px, 5.4vw, 48px); line-height: 1.12; margin: 0 0 14px; letter-spacing: -0.015em; }
+.hero p.lede { font-size: 21px; color: var(--text); max-width: 32em; margin: 0 auto 10px; }
+.hero p.sub { font-size: 16px; color: var(--text-2); max-width: 36em; margin: 0 auto 26px; }
+.cta { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 10px;
+  background: var(--accent); color: #fff; font-weight: 600; text-decoration: none; }
+.cta.soon { background: var(--bg-2); color: var(--text-2); border: 1px solid var(--border); cursor: default; }
+.small { font-size: 13px; color: var(--text-3); }
+
+section { padding: 32px 0; }
+section h2 { font-size: 24px; margin: 0 0 14px; }
+
+/* The example prompt. Rendered as text so it stays crisp and can type itself in. */
+.prompt-card { margin: 8px 0 24px; border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
+  background: #fcfcfd; box-shadow: 0 16px 40px rgba(24, 24, 32, 0.08); }
+.prompt-bar { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; padding: 12px 18px;
+  border-bottom: 1px solid var(--border); background: var(--bg-2); font-size: 13px; }
+.prompt-label { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--text); }
+.prompt-label svg { color: var(--accent); align-self: center; }
+.prompt-hint { color: var(--text-3); }
+.prompt-body { margin: 0; padding: 18px 20px 22px; overflow-x: auto; color: #3f3f46;
+  font: 13.5px/1.75 ui-monospace, "Cascadia Mono", "SF Mono", Consolas, Menlo, monospace; }
+.prompt-body b { font-weight: 600; color: var(--text); }
+.prompt-body i { font-style: normal; color: var(--accent); font-weight: 600; }
+.tok { position: relative; display: inline-block; padding: 0 6px; border-radius: 5px; background: #ececf0; color: #3f3f46;
+  line-height: 1.5; cursor: default; transition: opacity 0.16s, background-color 0.25s, color 0.25s; }
+.tok[data-real]:hover { background: #dfe3fa; color: var(--accent); }
+.tok[data-real]:hover::after { content: attr(data-real); position: absolute; left: 50%; bottom: calc(100% + 6px); transform: translateX(-50%);
+  white-space: nowrap; padding: 4px 9px; border-radius: 7px; background: #fff; color: var(--text);
+  font: 12.5px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  box-shadow: 0 6px 20px rgba(24, 24, 32, 0.14), 0 0 0 1px var(--border); pointer-events: none; z-index: 2; }
+.tok.is-real { background: #fbf3e2; color: #8a5a06; }
+.tok.swap { opacity: 0.15; }
+
+/* Motion. Only applies with the "motion" class, which reduced-motion visitors never get. */
+.motion .type:not(.split), .motion .prompt-body .line:not(.split) { visibility: hidden; }
+.motion .split .ch, .motion .split .tok { opacity: 0; }
+.motion .split .ch.on, .motion .split .tok.on { opacity: 1; }
+.motion .fade { opacity: 0; transform: translateY(6px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.motion .fade.on { opacity: 1; transform: none; }
+.motion .lede .fade { display: inline-block; }
+.motion .fade-in-view, .motion .chat-card .msg, .motion .chat-card .composer { opacity: 0; transform: translateY(8px);
+  transition: opacity 0.5s ease, transform 0.5s ease; }
+.motion .fade-in-view.on, .motion .chat-card .msg.on, .motion .chat-card .composer.on { opacity: 1; transform: none; }
+.motion .chat-card .split .w { opacity: 0; transition: opacity 0.18s ease; }
+.motion .chat-card .split .w.on { opacity: 1; }
+.motion .chat-card .answer li:not(.started) { visibility: hidden; }
+.ch.caret::after { content: ""; display: inline-block; width: 0.08em; min-width: 2px; height: 0.95em; margin-left: 1px;
+  vertical-align: -0.1em; background: var(--accent); animation: blink 0.9s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+/* The AI chat the prompt is pasted into: generic, like any modern assistant. */
+.handoff { text-align: center; color: var(--text-3); font-size: 14px; margin: 6px 0 14px; }
+.handoff::before { content: ""; display: block; width: 1px; height: 26px; margin: 0 auto 8px; background: var(--border); }
+.chat-card { margin: 0 0 24px; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; background: #fff;
+  box-shadow: 0 16px 40px rgba(24, 24, 32, 0.08); }
+.chat-body { padding: 22px 24px 8px; display: flex; flex-direction: column; gap: 18px; }
+.msg.user { display: flex; justify-content: flex-end; }
+.msg.user .bubble { max-width: 72%; background: var(--bg-2); border-radius: 18px 18px 4px 18px; padding: 10px 14px;
+  color: var(--text-2); font-size: 15px; }
+.attachment { display: block; width: fit-content; margin-bottom: 6px; padding: 3px 9px; border-radius: 7px;
+  background: #fff; border: 1px solid var(--border); font-size: 12.5px; font-weight: 600; color: var(--text); }
+.msg.ai { max-width: 92%; color: var(--text); font-size: 15.5px; }
+.msg.ai p { margin: 0 0 10px; }
+.msg.ai ul { margin: 0 0 10px; padding-left: 20px; }
+.msg.ai li { margin: 4px 0; }
+.msg.ai .tok { font: 13px/1.5 ui-monospace, "Cascadia Mono", "SF Mono", Consolas, Menlo, monospace; }
+.thinking { color: var(--text-3); font-size: 13.5px; margin-bottom: 8px; }
+.thinking::after { content: " \203A"; }
+.thinking.active { background: linear-gradient(90deg, var(--text-3) 0%, var(--text-3) 35%, #c9ccd8 50%, var(--text-3) 65%, var(--text-3) 100%);
+  background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 1.6s linear infinite; }
+.thinking.active::after { content: ""; }
+@keyframes shimmer { from { background-position: 100% 0; } to { background-position: -150% 0; } }
+.composer { display: flex; align-items: center; justify-content: space-between; margin: 6px 18px 18px; padding: 10px 10px 10px 16px;
+  border: 1px solid var(--border); border-radius: 16px; color: var(--text-3); font-size: 15px; }
+.composer .send { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--border); color: #fff; font-weight: 700; }
+
+/* FAQ */
+.faq h2 { font-size: 24px; margin: 8px 0 12px; }
+.faq details { border-top: 1px solid var(--border); padding: 4px 0; }
+.faq details:last-of-type { border-bottom: 1px solid var(--border); }
+.faq summary { cursor: pointer; list-style: none; padding: 12px 28px 12px 0; position: relative; font-weight: 600; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 10px; font-size: 20px; color: var(--text-3); font-weight: 400; }
+.faq details[open] summary::after { content: "\2212"; }
+.faq details p { margin: 0 0 14px; color: var(--text-2); max-width: 64ch; }
+.notice { background: var(--accent-weak); border-radius: 12px; padding: 16px 18px; color: var(--text-2); }
+
+article { padding: 40px 0 56px; }
+article h1 { font-size: 32px; margin: 0 0 6px; }
+article h2 { font-size: 20px; margin: 32px 0 8px; }
+article p, article li { color: var(--text-2); }
+article p.updated { color: var(--text-3); font-size: 14px; margin-top: 0; }
+
+footer.site { border-top: 1px solid var(--border); padding: 24px 0 40px; font-size: 14px; color: var(--text-3); }
+footer.site .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+footer.site a { color: var(--text-3); }

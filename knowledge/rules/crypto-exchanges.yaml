@@ -1,0 +1,8 @@
+id: crypto-exchanges
+category: Account types
+enabled_by_default: false
+applies_to: [review, compare, prepare]
+text: >-
+  Ask about crypto held with foreign exchanges, and note that reporting rules for it are still changing.
+short: >-
+  Ask about crypto at foreign exchanges; rules are still changing.

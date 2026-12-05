@@ -1,0 +1,8 @@
+id: signature-authority-children
+category: Ownership
+enabled_by_default: true
+applies_to: [review, compare, prepare]
+text: >-
+  Ask whether the filer has signature authority over a child's account. Custodial accounts count.
+short: >-
+  Ask about signature authority over children's accounts; custodial accounts count.

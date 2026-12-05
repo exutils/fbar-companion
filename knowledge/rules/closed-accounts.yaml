@@ -1,0 +1,8 @@
+id: closed-accounts
+category: Completeness
+enabled_by_default: true
+applies_to: [review, compare, prepare]
+text: >-
+  Ask about accounts closed during the year. They must still be reported for that year.
+short: >-
+  Ask about accounts closed during the year; they must still be reported.

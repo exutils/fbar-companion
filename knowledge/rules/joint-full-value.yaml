@@ -1,0 +1,9 @@
+id: joint-full-value
+category: Ownership
+enabled_by_default: true
+applies_to: [review, compare, prepare]
+text: >-
+  For joint accounts, each owner reports the account's full maximum value, not their share. Ask how many joint
+  owners there are.
+short: >-
+  Joint accounts: report the full maximum value and the number of joint owners.

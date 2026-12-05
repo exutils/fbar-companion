@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · FBAR Companion</title>
+  <meta name="description" content="FBAR Companion doesn't collect, send or store your data anywhere but your own computer.">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="img/favicon.png" width="24" height="24" alt="">FBAR Companion</a>
+      <nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap narrow">
+    <article>
+      <h1>Privacy policy</h1>
+      <p class="updated">Last updated November 28, 2026</p>
+
+      <p>
+        FBAR Companion is a free desktop app that helps US persons living abroad review and prepare their FBAR
+        (FinCEN Form 114). It was built so that your financial information never has to leave your computer.
+        This policy explains what that means in practice.
+      </p>
+
+      <h2>The short version</h2>
+      <ul>
+        <li>We don’t collect any personal data. There are no accounts, no analytics and no telemetry.</li>
+        <li>Your FBAR PDFs are read on your computer. The app never uploads them or their contents.</li>
+        <li>The app never contacts an AI model. You decide what, if anything, to paste into one.</li>
+      </ul>
+
+      <h2>What the app does with your data</h2>
+      <p>
+        When you add an FBAR PDF, the app reads it on your computer and replaces names, institutions and account
+        numbers with tokens such as <code>ACCT-7F3A</code>. Tokens are created with a secret key that is generated
+        on your computer and never leaves it.
+      </p>
+      <p>
+        If you leave “Keep filings on this computer” switched on, the parsed filings, your filing checklists and the
+        key are saved in the app’s data folder, encrypted by your operating system (Windows DPAPI or the macOS
+        Keychain) so that only your user account can open them. If you switch it off, filings and checklists are kept
+        only in memory and are gone when you close the app. Settings → “Delete all local data” removes everything the
+        app has stored.
+      </p>
+      <p>
+        When you agree to the terms of use, the app records the terms version and the date on your computer. This
+        record is not sent anywhere.
+      </p>
+
+      <h2>AI models you choose to use</h2>
+      <p>
+        The app builds a prompt that contains tokens and value ranges instead of names and account numbers. If you
+        copy that prompt into an AI service such as Claude or ChatGPT, that service receives what you paste, under
+        its own privacy policy. We don’t see it and have no relationship with those services. Please read a prompt
+        before you share it.
+      </p>
+
+      <h2>Network connections</h2>
+      <p>
+        The app makes no network connections of its own. Links such as “Support this project” or “Terms of use” open
+        in your web browser only when you click them. A future version may download updated knowledge-base rules from
+        this website or check whether a new version is available. Those requests would contain no information about
+        you or your filings, could be switched off in Settings, and this policy will be updated before they ship.
+      </p>
+
+      <h2>This website</h2>
+      <p>
+        This site is hosted on GitHub Pages and loads no third-party fonts, scripts or analytics. GitHub may keep
+        standard server logs, such as IP addresses, under the
+        <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.
+      </p>
+
+      <h2>Microsoft Store</h2>
+      <p>
+        If you install the app from the Microsoft Store, Microsoft handles the download and may collect information
+        about it under the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>.
+        We only see aggregated, anonymous install and crash statistics that the Store provides to all publishers.
+      </p>
+
+      <h2>Children</h2>
+      <p>The app is meant for adults filing their own FBAR and is not directed at children.</p>
+
+      <h2>Your rights</h2>
+      <p>
+        Because we don’t collect or hold personal data about you, there is nothing for us to access, correct or delete
+        on our side. All data the app keeps is on your computer and under your control.
+      </p>
+
+      <h2>Changes and contact</h2>
+      <p>
+        If this policy changes, the new version will be posted here with a new date. Questions or concerns are welcome
+        as an issue on <a href="https://github.com/exutils/fbar-companion/issues">GitHub</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>FBAR Companion is not affiliated with FinCEN, the IRS or any government agency.</span>
+      <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+    </div>
+  </footer>
+</body>
+</html>

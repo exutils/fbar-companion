@@ -1,0 +1,9 @@
+id: treasury-year-end-rate
+category: Valuation
+enabled_by_default: true
+applies_to: [review, compare, prepare]
+text: >-
+  Convert maximum values with the Treasury Reporting Rates of Exchange for December 31 of the reporting year,
+  not the IRS yearly average used for tax returns.
+short: >-
+  Convert with the Treasury Reporting Rate of Exchange for Dec 31, not the IRS yearly average.

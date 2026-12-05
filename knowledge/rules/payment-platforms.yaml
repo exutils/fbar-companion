@@ -1,0 +1,9 @@
+id: payment-platforms
+category: Account types
+enabled_by_default: true
+applies_to: [review, compare, prepare]
+text: >-
+  Ask about balances held with payment and money platforms outside the US, such as PayPal (Europe), Wise,
+  Revolut or a European Stripe account. They may be reportable foreign accounts even when the balance is small.
+short: >-
+  Ask about balances on non-US payment platforms (PayPal Europe, Wise, Revolut, Stripe); they may be reportable.

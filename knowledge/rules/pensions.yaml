@@ -1,0 +1,9 @@
+id: pensions
+category: Account types
+enabled_by_default: true
+applies_to: [review, compare, prepare]
+text: >-
+  Pension and retirement accounts abroad are generally reportable. Ask about workplace and private pensions,
+  not only bank accounts.
+short: >-
+  Pension and retirement accounts abroad are generally reportable; ask about them.
